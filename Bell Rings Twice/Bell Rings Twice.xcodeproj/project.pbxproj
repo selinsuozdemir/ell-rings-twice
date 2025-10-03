@@ -1,0 +1,576 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		F6915BD62E381E2E00759374 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F6915BB72E381E2C00759374 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F6915BBE2E381E2C00759374;
+			remoteInfo = "Bell Rings Twice";
+		};
+		F6915BE02E381E2E00759374 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F6915BB72E381E2C00759374 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F6915BBE2E381E2C00759374;
+			remoteInfo = "Bell Rings Twice";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F6915BBF2E381E2C00759374 /* Bell Rings Twice.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Bell Rings Twice.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F6915BD52E381E2E00759374 /* Bell Rings TwiceTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Bell Rings TwiceTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F6915BDF2E381E2E00759374 /* Bell Rings TwiceUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Bell Rings TwiceUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F6915BE72E381E2E00759374 /* Exceptions for "Bell Rings Twice" folder in "Bell Rings Twice" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = F6915BBE2E381E2C00759374 /* Bell Rings Twice */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F6915BC12E381E2C00759374 /* Bell Rings Twice */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F6915BE72E381E2E00759374 /* Exceptions for "Bell Rings Twice" folder in "Bell Rings Twice" target */,
+			);
+			path = "Bell Rings Twice";
+			sourceTree = "<group>";
+		};
+		F6915BD82E381E2E00759374 /* Bell Rings TwiceTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Bell Rings TwiceTests";
+			sourceTree = "<group>";
+		};
+		F6915BE22E381E2E00759374 /* Bell Rings TwiceUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Bell Rings TwiceUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F6915BBC2E381E2C00759374 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6915BD22E381E2E00759374 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6915BDC2E381E2E00759374 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F6915BB62E381E2C00759374 = {
+			isa = PBXGroup;
+			children = (
+				F6915BC12E381E2C00759374 /* Bell Rings Twice */,
+				F6915BD82E381E2E00759374 /* Bell Rings TwiceTests */,
+				F6915BE22E381E2E00759374 /* Bell Rings TwiceUITests */,
+				F6915BC02E381E2C00759374 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F6915BC02E381E2C00759374 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F6915BBF2E381E2C00759374 /* Bell Rings Twice.app */,
+				F6915BD52E381E2E00759374 /* Bell Rings TwiceTests.xctest */,
+				F6915BDF2E381E2E00759374 /* Bell Rings TwiceUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F6915BBE2E381E2C00759374 /* Bell Rings Twice */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F6915BE82E381E2E00759374 /* Build configuration list for PBXNativeTarget "Bell Rings Twice" */;
+			buildPhases = (
+				F6915BBB2E381E2C00759374 /* Sources */,
+				F6915BBC2E381E2C00759374 /* Frameworks */,
+				F6915BBD2E381E2C00759374 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F6915BC12E381E2C00759374 /* Bell Rings Twice */,
+			);
+			name = "Bell Rings Twice";
+			packageProductDependencies = (
+			);
+			productName = "Bell Rings Twice";
+			productReference = F6915BBF2E381E2C00759374 /* Bell Rings Twice.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F6915BD42E381E2E00759374 /* Bell Rings TwiceTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F6915BED2E381E2E00759374 /* Build configuration list for PBXNativeTarget "Bell Rings TwiceTests" */;
+			buildPhases = (
+				F6915BD12E381E2E00759374 /* Sources */,
+				F6915BD22E381E2E00759374 /* Frameworks */,
+				F6915BD32E381E2E00759374 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F6915BD72E381E2E00759374 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F6915BD82E381E2E00759374 /* Bell Rings TwiceTests */,
+			);
+			name = "Bell Rings TwiceTests";
+			packageProductDependencies = (
+			);
+			productName = "Bell Rings TwiceTests";
+			productReference = F6915BD52E381E2E00759374 /* Bell Rings TwiceTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F6915BDE2E381E2E00759374 /* Bell Rings TwiceUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F6915BF02E381E2E00759374 /* Build configuration list for PBXNativeTarget "Bell Rings TwiceUITests" */;
+			buildPhases = (
+				F6915BDB2E381E2E00759374 /* Sources */,
+				F6915BDC2E381E2E00759374 /* Frameworks */,
+				F6915BDD2E381E2E00759374 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F6915BE12E381E2E00759374 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F6915BE22E381E2E00759374 /* Bell Rings TwiceUITests */,
+			);
+			name = "Bell Rings TwiceUITests";
+			packageProductDependencies = (
+			);
+			productName = "Bell Rings TwiceUITests";
+			productReference = F6915BDF2E381E2E00759374 /* Bell Rings TwiceUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F6915BB72E381E2C00759374 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					F6915BBE2E381E2C00759374 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					F6915BD42E381E2E00759374 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = F6915BBE2E381E2C00759374;
+					};
+					F6915BDE2E381E2E00759374 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = F6915BBE2E381E2C00759374;
+					};
+				};
+			};
+			buildConfigurationList = F6915BBA2E381E2C00759374 /* Build configuration list for PBXProject "Bell Rings Twice" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F6915BB62E381E2C00759374;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F6915BC02E381E2C00759374 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F6915BBE2E381E2C00759374 /* Bell Rings Twice */,
+				F6915BD42E381E2E00759374 /* Bell Rings TwiceTests */,
+				F6915BDE2E381E2E00759374 /* Bell Rings TwiceUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F6915BBD2E381E2C00759374 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6915BD32E381E2E00759374 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6915BDD2E381E2E00759374 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F6915BBB2E381E2C00759374 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6915BD12E381E2E00759374 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6915BDB2E381E2E00759374 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F6915BD72E381E2E00759374 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F6915BBE2E381E2C00759374 /* Bell Rings Twice */;
+			targetProxy = F6915BD62E381E2E00759374 /* PBXContainerItemProxy */;
+		};
+		F6915BE12E381E2E00759374 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F6915BBE2E381E2C00759374 /* Bell Rings Twice */;
+			targetProxy = F6915BE02E381E2E00759374 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F6915BE92E381E2E00759374 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Bell Rings Twice/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.selinsu.Bell-Rings-Twice";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F6915BEA2E381E2E00759374 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Bell Rings Twice/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.selinsu.Bell-Rings-Twice";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F6915BEB2E381E2E00759374 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F6915BEC2E381E2E00759374 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F6915BEE2E381E2E00759374 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.selinsu.Bell-Rings-TwiceTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Bell Rings Twice.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Bell Rings Twice";
+			};
+			name = Debug;
+		};
+		F6915BEF2E381E2E00759374 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.selinsu.Bell-Rings-TwiceTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Bell Rings Twice.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Bell Rings Twice";
+			};
+			name = Release;
+		};
+		F6915BF12E381E2E00759374 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.selinsu.Bell-Rings-TwiceUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Bell Rings Twice";
+			};
+			name = Debug;
+		};
+		F6915BF22E381E2E00759374 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.selinsu.Bell-Rings-TwiceUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Bell Rings Twice";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F6915BBA2E381E2C00759374 /* Build configuration list for PBXProject "Bell Rings Twice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F6915BEB2E381E2E00759374 /* Debug */,
+				F6915BEC2E381E2E00759374 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F6915BE82E381E2E00759374 /* Build configuration list for PBXNativeTarget "Bell Rings Twice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F6915BE92E381E2E00759374 /* Debug */,
+				F6915BEA2E381E2E00759374 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F6915BED2E381E2E00759374 /* Build configuration list for PBXNativeTarget "Bell Rings TwiceTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F6915BEE2E381E2E00759374 /* Debug */,
+				F6915BEF2E381E2E00759374 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F6915BF02E381E2E00759374 /* Build configuration list for PBXNativeTarget "Bell Rings TwiceUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F6915BF12E381E2E00759374 /* Debug */,
+				F6915BF22E381E2E00759374 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F6915BB72E381E2C00759374 /* Project object */;
+}
