@@ -1,2 +1,4 @@
-# ell-rings-twice
-A Swift iOS app project – Bell Rings Twice
+# Bell Rings Twice
+
+An iOS app built with Swift.  
+This project was developed as part of my personal iOS learning journey.  
